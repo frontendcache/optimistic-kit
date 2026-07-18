@@ -1,0 +1,63 @@
+{
+  "name": "optimistic-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Optimistic updates with automatic rollback on error and pluggable conflict resolution, for React Query and SWR.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react-query": {
+      "types": "./dist/react-query.d.ts",
+      "import": "./dist/react-query.js"
+    },
+    "./swr": {
+      "types": "./dist/swr.d.ts",
+      "import": "./dist/swr.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": [
+    "optimistic-updates",
+    "rollback",
+    "react-query",
+    "swr",
+    "mutations",
+    "conflict-resolution",
+    "server-state",
+    "cache",
+    "tanstack-query",
+    "last-write-wins"
+  ],
+  "homepage": "https://www.frontendcache.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frontendcache/optimistic-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/frontendcache/optimistic-kit/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
